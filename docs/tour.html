@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title data-en="Coach × Creator · Product tour">品牌 UGC 双端协作系统 · 原型导览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8fd;color:#182442;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1180px;margin:auto;padding:18px 30px}header,nav,.controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding-bottom:14px;border-bottom:1px solid #dce2ee}header strong{font-size:18px}button,a{font:inherit;color:#2c52ce;cursor:pointer;font-weight:600;text-underline-offset:4px}
+button{border:0;background:transparent;border-radius:9px;padding:7px 14px}button:hover{background:#e8edff}button[aria-current],#next{color:white;background:#2c52ce}button:disabled{opacity:.4;cursor:default}
+nav{justify-content:flex-start;margin:16px 0;gap:4px;font-size:15px}
+h1{font-size:clamp(22px,3vw,30px);line-height:1.4;margin:16px 0 6px;letter-spacing:-.5px}
+p{margin:0}#why{color:#40516e;max-width:950px}figure{margin:18px 0;background:white;border:1px solid #dde4f2;padding:16px;border-radius:16px}
+img{display:block;margin:auto;width:100%;max-height:64vh;object-fit:contain}#photo{cursor:zoom-in}
+figcaption,footer{font-size:13px;color:#516282}figcaption{margin-top:12px;text-align:center}footer{padding:12px 0}.controls{font-size:15px}
+@media(max-width:650px){main{padding:14px}nav{display:grid;grid-template-columns:repeat(3,1fr);font-size:14px}button{padding:8px 6px}header a{font-size:14px}figure{padding:6px}h1{font-size:23px}figcaption{text-align:left;padding:4px}}
+
+#locale{font-size:14px;line-height:1.5;border:1px solid #c7d3e7;border-radius:8px;padding:5px 12px;background:white;color:#244db1;white-space:nowrap;font-weight:600}
+#locale:hover{background:#ebf1ff}header{flex-wrap:wrap;gap:9px}header>:first-child{margin-right:auto}
+@media(max-width:520px){header{font-size:14px}#locale{padding:5px 8px;font-size:13px}}
+html[lang=en] h1{text-wrap:balance} @media(max-width:650px){html[lang=en] nav button{font-size:13px;padding-inline:3px}header strong{width:100%}}
+</style>
+<main>
+<header><strong data-en="Coach × Creator　/　Brand UGC">Coach × Creator　/　品牌 UGC</strong><a href="settlement.html" data-en="Try the final pay demo ↗">体验补发流程 ↗</a><button type="button" id="locale">English</button></header>
+<nav aria-label="选择场景" data-en-label="Choose a scene"></nav>
+<section aria-live="polite"><h1></h1><p id="why"></p><a id="review" href="script-review.html" hidden data-en="Trace a video to its script and decide what to film next →">从视频查回脚本，看看哪条值得再拍 →</a></section>
+<figure><a id="photo" target="_blank" rel="noopener"><img alt=""></a><figcaption></figcaption></figure>
+<div class="controls"><button id="previous" data-en="← Back">← 上一页</button><span id="counter"></span><button id="next"></button></div>
+<footer data-en="The map shows the original workflow. The five prototype screens use fictional names, feedback, metrics and amounts. Some labels and fields have been adapted. Select any image to enlarge it.">全景图按实际流程整理。其余五张为历史原型的局部截图，使用虚构人名、反馈、指标与金额，调整了部分文案和字段。点击图片可打开大图。</footer>
+</main>
+<script>
+
+const params = new URLSearchParams(location.search);
+const en = params.get('lang') === 'en';
+const tr = (zh, english) => en ? english : zh;
+const locale = document.getElementById('locale');
+let position = 0;
+function initialPosition(fallback=0) {
+  const value = Number(params.get('step'));
+  return Number.isInteger(value) && value >= 1 && value <= 6 ? value-1 : fallback;
+}
+if (en) {
+  document.documentElement.lang = 'en';
+  document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset.en);
+  document.querySelectorAll('[data-en-label]').forEach(el=>el.setAttribute('aria-label',el.dataset.enLabel));
+  document.querySelectorAll('a[href]').forEach(el=>{
+    const link = new URL(el.href);
+    link.searchParams.set('lang','en');
+    el.href = link.href;
+  });
+}
+locale.textContent = tr('English','中文');
+locale.lang = tr('en','zh-CN');
+locale.onclick = () => {
+  const url = new URL(location.href);
+  url.searchParams.set('lang',tr('en','zh'));
+  url.searchParams.set('step',position+1);
+  const details = document.querySelector('details');
+  if (details) url.searchParams.set('expanded',details.open?'1':'0');
+  location.replace(url.href);
+};
+
+const slides=en?[
+ ['Overview','system-map.en.svg','How do coaches and creators work together?','Coaches use past results to recommend scripts. Creators add links after posting so the team can see which ideas are worth trying again.','Six stages of collaboration and the steps to take when a creator leaves'],
+ ['Videos','screens/videos.png','Why does a video that passed the AI check still need work?','Mia has submitted her desk setup video twice. The AI column says Pass, while the status says Needs revision. Details shows what her coach wants changed.','Creator · Videos & Review · DEMO_07'],
+ ['Feedback','screens/feedback.png','Keep the new opening. Hold the last shot.','Mia replaced a long introduction with a shot of her finished desk. Her coach now wants two more seconds at the end. Anyone taking over can see which feedback belongs to which version.','Creator · Two submissions for the same video, newest first'],
+ ['Monitor','screens/monitor.png','Coach Daily Monitor · Who needs a follow-up?','Creator C has no posts on record for yesterday. Check the schedule, revisions and missing links. Mia’s two videos drew 18,500 views. The video details show which script she used for each.','Coach · Yesterday’s posts, views, engagement rate and estimated cost'],
+ ['Team pay','screens/payroll.en.png','Who still needs to confirm, and who is waiting for payment?','Mia is in the first row. Her $180 base pay, $40 view bonus and $40 in extras bring her total to $260. She still needs to confirm that amount.','Coach · November 1–14 · $640 across four creators'],
+ ['Earnings','screens/earnings.png','How can Mia check that the missing $20 is included?','Earnings shows the same $260 statement. The $40 in extras includes a $20 reward and a $20 adjustment for the prior period. Finance pays Mia after she confirms.','Creator · November 1–14 · Awaiting confirmation']
+]:[
+ ['全景图','system-map.svg','从入职到结算，双方怎么配合？','拍摄前，Coach 根据模板表现推荐选题。发布后，Creator 登记各平台链接，方便团队复盘，决定下一轮拍什么。','双端协作全景图 · 六个协作环节与合作结束后的交接顺序'],
+ ['视频列表','screens/videos.png','AI 通过了，视频为什么还在返修？','Mia 第二次提交了桌面布置视频。AI 一栏显示 Pass，当前状态仍是 Needs revision。她可以从 Details 查看这次要改什么。','Creator 端 · Videos & Review · DEMO_07'],
+ ['两版反馈','screens/feedback.png','第一版改开场，第二版只改结尾','第一版的自我介绍太长，Coach 建议先展示成品。第二版已经改好开场，Coach 希望结尾再多停两秒。接手的同事能直接看到上轮意见和这次需要复核的地方。','Creator 端 · 同一条视频的版本记录，最新一次提交在上方'],
+ ['日常看板','screens/monitor.png','Coach Daily Monitor · 今天先跟进谁？','Creator C 昨天没有发布记录，先核对排期、返修进度和链接。Mia 的两条视频有 18,500 次播放，还可以顺着视频明细查回她用了哪条脚本。','Coach 端 · 昨日发布数、播放量、互动率与预估成本'],
+ ['团队结算','screens/payroll.png','同一批薪资，谁还没确认，谁在等付款？','看第一行。Mia 的基础报酬是 180 美元，播放奖励 40 美元，其他款项 40 美元，合计 260 美元。这笔款项还在等她确认。','Coach 端 · 11 月 1 日至 14 日，四人合计 640 美元'],
+ ['个人收入','screens/earnings.png','Mia 怎么核对上期补发的 20 美元？','她在 Earnings 核对同一张 260 美元的薪资条。Extras 里的 40 美元由 20 美元专项奖励和 20 美元补发组成。确认明细后，仍需等待财务付款。','Creator 端 · 11 月 1 日至 14 日，当前金额待确认']
+];
+const q=s=>document.querySelector(s);
+const buttons=slides.map(([name],i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>show(i);q('nav').append(b);return b});
+let index=0;
+function show(i){
+ index=i; position=i;
+ q('#review').hidden=i!==3;
+ const [name,path,title,why,caption]=slides[i];
+ q('h1').textContent=title;q('#why').textContent=why;
+ q('#photo').href=q('img').src=path;q('img').alt=q('figcaption').textContent=caption;
+ buttons.forEach((b,j)=>{if(i===j)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
+ q('#counter').textContent=(i+1)+' / '+slides.length;
+ q('#previous').disabled=!i;
+ q('#next').textContent=i===slides.length-1?tr('回到全景图 ↺','Overview ↺'):slides[i+1][0]+' →';
+ window.scrollTo(0,0);
+}
+q('#previous').onclick=()=>show(Math.max(0,index-1));
+q('#next').onclick=()=>show((index+1)%slides.length);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight')show(Math.max(0,Math.min(slides.length-1,index+(e.key==='ArrowLeft'?-1:1))))});
+show(initialPosition(location.hash==='#monitor'?3:0));
+</script>
+</html>

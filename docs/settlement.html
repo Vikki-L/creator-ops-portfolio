@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title data-en="Final pay · Coach × Creator">最后一张薪资条 · Coach × Creator</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182f32;--muted:#546d6e;--green:#006a5b;--line:#dbe4df;--paper:#f6f7f2}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;padding:26px 36px;margin:auto}
+header,.row,.controls,.meta,.total,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid var(--line);padding-bottom:16px;font-size:16px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:.1px}
+.logo{display:flex;width:32px;height:28px;align-items:center}
+.logo:before,.logo:after{content:"";display:block;background:var(--green);width:19px;height:23px;border-radius:10px 10px 0 10px}
+.logo:after{background:#e89d4d;transform:rotate(180deg);margin:5px 0 0 -5px}
+button{font:inherit;cursor:pointer;color:inherit;border:none;background:none;border-radius:9px;padding:8px 12px;font-weight:600}
+button:focus-visible{outline:3px solid #bd650d;outline-offset:3px}
+button:hover:enabled{background:#e6ede8}
+button:disabled{opacity:.43;cursor:default}
+#reset{font-size:14px;color:var(--muted);padding:6px 0}
+h1{margin:20px 0 5px;font-size:clamp(25px,3vw,35px);line-height:1.35;letter-spacing:-.7px}
+p{margin:0}
+.intro,footer,.muted{color:var(--muted)}
+.status{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink);color:white;margin:21px 0 18px;border-radius:14px;padding:17px 0}
+.status>div{padding:0 24px}
+.status>div+div{border-left:1px solid #496063}
+.status span{display:block;color:#bed1d0;font-size:13px;margin-bottom:2px}
+.status b{font-size:17px}
+#payment,#account{color:#ffce90}
+#payment.done,#account.done{color:#a3e4cb}
+.panels{display:grid;grid-template-columns:1fr 1.14fr;gap:18px}
+article{border:1px solid var(--line);border-radius:16px;background:white;padding:23px 26px;display:flex;flex-direction:column;min-width:0}
+.meta{font-size:13px;font-weight:600;color:var(--muted)}
+h2{font-size:21px;margin:4px 0 10px;line-height:1.45}
+.total{font-weight:600;margin-top:11px}
+#amount{font-size:28px;color:var(--green);font-weight:700}
+.row{padding:8px 0;border-bottom:1px solid #edf1ed;font-size:14px}
+.row span+span{font-weight:600}
+.bonus{color:#984a09;background:#fff5e6;padding:8px 12px;margin:0 -12px;border-radius:7px}
+.adjusted{background:#e7f5ef;color:#00624c}
+#receipt{font-size:13px;color:var(--muted);margin-top:5px}
+#role{color:var(--green)}
+#detail{min-height:54px}
+#note{padding:13px 16px;background:#eff5f1;border-left:3px solid #308374;border-radius:0 8px 8px 0;margin:15px 0;font-size:14px}
+#note strong{display:block;color:var(--green);margin-bottom:3px}
+.controls{margin-top:auto;flex-wrap:wrap;padding-top:8px}
+#next{color:#fff;background:var(--green);padding:11px 20px}
+#next:hover{background:#075047}
+.progress{display:flex;gap:6px;margin:13px 0 15px}
+.progress i{height:4px;flex:1;background:#e4ebe7;border-radius:8px}
+.progress .active{background:#168475}
+footer{padding-top:16px;font-size:13px}
+@media(max-width:850px){
+ main{padding:18px 20px}article{padding:18px}.status>div{padding:0 14px}.controls{gap:7px}#next{padding:10px 12px}
+}
+@media(max-width:700px){
+ .panels{grid-template-columns:1fr;gap:12px}.status{grid-template-columns:1fr 1fr;row-gap:12px;margin:15px 0 12px;padding:12px 0}
+ .status>div:nth-child(3){border:0}.status b{font-size:15px}main{padding:14px}
+ header{font-size:14px;padding-bottom:10px}h1{margin-top:16px;text-wrap:balance}.intro{font-size:14px}
+ .row{padding-top:5px;padding-bottom:5px}.total{margin:4px 0 0}#amount{font-size:24px}
+ #detail{min-height:0}.brand{gap:6px}#previous{padding:6px 0}#next{font-size:14px}
+}
+
+#locale{font-size:14px;line-height:1.5;border:1px solid #c7d3e7;border-radius:8px;padding:5px 12px;background:white;color:#244db1;white-space:nowrap;font-weight:600}
+#locale:hover{background:#ebf1ff}header{flex-wrap:wrap;gap:9px}header>:first-child{margin-right:auto}
+@media(max-width:520px){header{font-size:14px}#locale{padding:5px 8px;font-size:13px}}
+html[lang=en] .intro{max-width:900px}html[lang=en] h1{text-wrap:balance}html[lang=en] .meta{flex-wrap:wrap} @media(max-width:530px){.brand{width:100%}html[lang=en] #next{font-size:13px}}
+</style>
+<main>
+<header><div class="brand"><span class="logo" aria-hidden="true"></span>Coach × Creator</div><button id="reset" data-en="↺ Restart">↺ 重新演示</button><button type="button" id="locale">English</button></header>
+<h1 data-en="Mia has left the program. What about the missing $20?">合作结束了，最后一笔补发怎么办？</h1>
+<p class="intro" data-en="Mia no longer has access to the script library. On the next pay date, she opens Earnings and spots a missing adjustment from the previous cycle.">Mia 的脚本库权限已经关闭。到了双周结算日，她在 Earnings 里发现上期的补发还没算进去。</p>
+<section aria-label="退出与结算状态" data-en-label="Offboarding and pay status" class="status">
+  <div><span data-en="Engagement">合作关系</span><b data-en="Ended">已终止</b></div>
+  <div><span data-en="Script access">脚本库权限</span><b data-en="Revoked">已回收</b></div>
+  <div><span data-en="Payment">本期款项</span><b id="payment"></b></div>
+  <div><span data-en="Accounts">相关账号</span><b id="account"></b></div>
+</section>
+<div class="panels">
+  <article aria-label="双端共用的薪资明细" data-en-label="Statement shared by Mia and her coach">
+    <div class="meta"><span>Earnings · Mia</span><span data-en="Nov 1–14">11 月 1 日 — 14 日</span></div>
+    <h2 data-en="Pay statement">本期薪资条</h2>
+    <div class="row"><span data-en="Base pay">基础报酬</span><span>$180</span></div>
+    <div class="row"><span data-en="View bonus">播放奖励 · View bonus</span><span>$40</span></div>
+    <div class="row"><span data-en="Reward">专项奖励 · Reward</span><span>$20</span></div>
+    <div class="row bonus" id="bonus"><span data-en="Prior-period adjustment">上期补发</span><span id="extra"></span></div>
+    <div class="total"><span><span data-en="Total">本期合计</span> <small class="muted">USD</small></span><span id="amount"></span></div>
+    <p id="receipt"></p>
+  </article>
+  <article aria-label="操作演示" data-en-label="Walkthrough">
+    <div aria-live="polite" aria-atomic="true">
+      <div class="meta"><span id="role"></span><span id="step"></span></div>
+      <div class="progress" aria-hidden="true"></div>
+      <h2 id="title"></h2>
+      <p id="detail"></p>
+      <div id="note"><strong id="label"></strong><p id="message"></p></div>
+    </div>
+    <div class="controls"><button id="previous" data-en="← Back">← 上一步</button><button id="next"></button></div>
+  </article>
+</div>
+<footer data-en="Simulation with fictional names, dates and amounts. This demo cannot send messages, transfer funds or change account access.">交互示例 · 人物、日期与金额为虚构，界面为流程示意。操作仅作用于本页，不会发送消息、支付款项或变更真实权限。</footer>
+</main>
+<script>
+
+const params = new URLSearchParams(location.search);
+const en = params.get('lang') === 'en';
+const tr = (zh, english) => en ? english : zh;
+const locale = document.getElementById('locale');
+let position = 0;
+function initialPosition(fallback=0) {
+  const value = Number(params.get('step'));
+  return Number.isInteger(value) && value >= 1 && value <= 6 ? value-1 : fallback;
+}
+if (en) {
+  document.documentElement.lang = 'en';
+  document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset.en);
+  document.querySelectorAll('[data-en-label]').forEach(el=>el.setAttribute('aria-label',el.dataset.enLabel));
+  document.querySelectorAll('a[href]').forEach(el=>{
+    const link = new URL(el.href);
+    link.searchParams.set('lang','en');
+    el.href = link.href;
+  });
+}
+locale.textContent = tr('English','中文');
+locale.lang = tr('en','zh-CN');
+locale.onclick = () => {
+  const url = new URL(location.href);
+  url.searchParams.set('lang',tr('en','zh'));
+  url.searchParams.set('step',position+1);
+  const details = document.querySelector('details');
+  if (details) url.searchParams.set('expanded',details.open?'1':'0');
+  location.replace(url.href);
+};
+
+const steps = en ? [
+  ['Creator · Mia','The statement is $20 short','Mia checks her base pay and both bonuses. She flags the missing amount on this statement so her coach can see which pay period to check.','Message from Mia','“Could you check the $20 adjustment from last period? I don’t see it here.”','Flag discrepancy →','Waiting for Mia to review'],
+  ['Coach · Payment review','Check the previous period','The records show that $20 is still due. The coach adds a separate adjustment, records the reason and sends the revised statement back to Mia.','Adjustment note','Missed $20 from the previous cycle. Base pay and bonuses are unchanged.','Add $20 and resend →','Mia flagged the amount · Coach review pending'],
+  ['Creator · Mia','The revised total is $260','Mia checks the new adjustment in Earnings. Once she confirms the amount, finance will pay her on the regular schedule.','What changed','Both sides see the total rise from $240 to $260, with the $20 correction on its own line.','Confirm $260 →','Coach added $20 · Waiting for Mia'],
+  ['Finance · Payment','Confirmed and waiting for payment','Finance arranges payment on the regular schedule and records the result once the transfer succeeds. Mia’s accounts remain active.','Why track these separately?','An export, a creator’s confirmation and a successful payment can happen at different times. Only the last one settles the balance.','Simulate successful payment →','Mia confirmed $260 · Payment pending'],
+  ['Operations · Accounts','Payment has cleared','Operations checks the final payment record before disabling Mia’s associated accounts.','Two changes to access','Script access ended when Mia left. Her accounts stayed open until she received the final payment.','Simulate account closure →','Finance recorded the $260 payment'],
+  ['Complete','Mia received her final payment','The $260 included the missing $20. Operations has now disabled the accounts.','A question for your team','When a creator leaves, can finance still find the outstanding balance and can the creator still check the statement?','Start again ↺','Mia confirmed · Finance paid $260']
+] : [
+  ['Creator · Mia','这张薪资条少了 $20','Mia 核对了基础报酬和两项奖励。她可以在这张薪资条上提出异议，让 Coach 核对本期明细。','Mia 的留言','“上期有一笔 $20 的补发，能帮我核对一下吗？”','提交异议 →','等待 Mia 核对'],
+  ['Coach · 结算管理','核对上期记录，补上差额','Coach 查到上期确有一笔未结的 $20。将补发计入本期薪资条，写明原因，再发给 Mia 确认。','调整说明','上期漏计 $20，本期补发。基础报酬和奖励保持不变。','补入 $20 并发回 →','Mia 已提出异议 · 等待 Coach 核对'],
+  ['Creator · Mia','同一张薪资条，合计变成 $260','Mia 在 Earnings 核对新增的 $20 补发。确认后，财务仍需按正常周期处理付款。','双方看到的变化','本期应付金额从 $240 调整为 $260。补发单独列明，方便核对差额。','确认 $260 →','Coach 已补入 $20 · 等待 Mia 确认'],
+  ['财务 · 支付核对','金额已确认，款项仍待支付','财务按正常周期安排付款。等实际支付成功，再将结果记回系统。此时 Mia 的账号仍保留。','为什么要分开记录？','导出文件、Creator 确认和款项结清发生在不同时间。只有支付成功才能记为已结清。','模拟支付成功并登记 →','Mia 已确认 $260 · 等待财务支付'],
+  ['运营 · 账号管理','款项结清，可以停用账号了','运营核对最后一笔款项的支付结果，确认已结清，再停用 Mia 的相关账号。','两次权限变更','合作结束当天就回收脚本库权限。相关账号一直保留到最后一笔钱结清。','模拟停用账号 →','财务已登记付款 · 已结清 $260'],
+  ['交接完成','Mia 的最后一笔款项已结清','本期合计 $260，包含补发的 $20。现已停用相关账号，整次交接完成。','换到自己的团队','把一位 Creator 标成「已退出」后，财务还能找到待付款项，Creator 还能核对明细吗？','重新体验 ↺','Mia 已确认 · 财务已结清 $260']
+];
+const el = id => document.getElementById(id);
+let current = 0;
+function render(index) {
+  current = position = index;
+  const adjusted = index >= 2;
+  const paid = index >= 4;
+  const closed = index === steps.length-1;
+  el('payment').textContent = paid ? tr('已结清','Paid') : index===3 ? tr('待支付','Pending') : tr('待核对','In review');
+  el('payment').classList.toggle('done',paid);
+  el('account').textContent = closed ? tr('已停用','Disabled') : tr('保留中','Active');
+  el('account').classList.toggle('done',closed);
+  el('extra').textContent = adjusted ? '+$20' : tr('未计入','Missing');
+  el('bonus').classList.toggle('adjusted',adjusted);
+  el('amount').textContent = adjusted ? '$260' : '$240';
+  el('step').textContent = (index+1)+' / '+steps.length;
+  document.querySelector('.progress').replaceChildren(...steps.map((_,i)=>{
+    const segment = document.createElement('i');
+    segment.classList.toggle('active',i<=index);
+    return segment;
+  }));
+  ['role','title','detail','label','message','next','receipt'].forEach((id,i)=>el(id).textContent=steps[index][i]);
+  el('previous').disabled = index === 0;
+}
+el('next').onclick = () => render((current+1)%steps.length);
+el('previous').onclick = () => render(Math.max(0,current-1));
+el('reset').onclick = () => render(0);
+render(initialPosition());
+</script>
+</html>

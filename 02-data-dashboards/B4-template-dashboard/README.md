@@ -1,3 +1,7 @@
+**简体中文** · [English](README.en.md)
+
+> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)。[模块归属](../../docs/module-map.md) · [已确认口径](../../docs/evidence-and-gaps.md)。
+
 # B4 · Template Dashboard · 模板数据看板
 
 > 70+ 爆款 Hook 模板的统计端 · 让 Coach 知道每个模板「最近数据怎么样、需不需要淘汰、谁拍得好」
@@ -36,3 +40,7 @@
 ---
 
 [← Board 02](../) · [← Main Portfolio](../../)
+
+## 已收回本项目的详细材料
+
+- [🟡 Template Dashboard · 模板数据看板](docs/independent-case-study.md)

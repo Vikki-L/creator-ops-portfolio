@@ -1,3 +1,7 @@
+**简体中文** · [English](README.en.md)
+
+> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)。[模块归属](../../docs/module-map.md) · [已确认口径](../../docs/evidence-and-gaps.md)。
+
 # D1 · Video Effectiveness · 视频效果分析
 
 > 周期性视频内容数据分析 · 拆解什么样的视频最有效 · 反哺 Template 库 + Coach 派活策略

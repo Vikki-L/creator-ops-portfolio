@@ -1,3 +1,7 @@
+**简体中文** · [English](README.en.md)
+
+> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)。[模块归属](../../docs/module-map.md) · [已确认口径](../../docs/evidence-and-gaps.md)。
+
 # C1 · Onboarding Bot · Discord 新人入职自动化
 
 > 一个 Discord Bot 接管所有新校园大使的入职流程 · 5 步自动化 + 知识库 FAQ 智能回答 · 二期优化基于完整 Python 数据 pipeline 反哺
@@ -37,18 +41,21 @@
 为了知道二期"该优化什么"，我设计了一套**完整的 Python 数据 pipeline**：
 
 ```
-pull Slack data → filter Onboarding messages → label & prepare 
-→ AI batch labeling (多轮迭代) → aggregate to FAQ → cluster FAQs 
+pull Slack data → filter Onboarding messages → label & prepare
+→ AI batch labeling (多轮迭代) → aggregate to FAQ → cluster FAQs
 → generate FAQ dashboard
 ```
 
-输出 FAQ 聚类成果（哪些问题被问得最多、Coach 标记 marker 的分布）→ **直接驱动二期 Bot 知识库的内容设计**。
+输出 FAQ 聚类成果（哪些问题被问得最多、Coach 标记 marker 的分布），用于二期知识库与流程优化。FAQ 二期已经上线，机器人优先回答常见问题，无法解决时由人工接手。
+
+提效分析以上线为节点，对比 onboarding 总时长，并拆分 FYP recording 提交、warmup 视频等环节。
 
 ## 📊 Key Results
 
 - ✅ Onboarding 团队**人工 DM 工作量显著下降**
 - ✅ Bot 挂掉重启不丢人状态（状态持久化生效）
-- ✅ 二期优化**有数据依据**（不是拍脑袋）
+- ✅ Bot 跑通 **95%**，其余由人工兜底。
+- ✅ FAQ 二期已经上线，优化有真实前后统计支持。
 
 ## 🔧 What I Owned
 
@@ -60,3 +67,10 @@ pull Slack data → filter Onboarding messages → label & prepare
 ---
 
 [← Board 03](../) · [← Main Portfolio](../../)
+
+## 已收回本项目的详细材料
+
+- [01 · Problem & Context](docs/01-problem-and-context.md)
+- [02 · Bot Design · 5 步自动化 + 邀请码机制](docs/02-bot-design.md)
+- [03 · Data Pipeline · 二期数据依据 · 让二期优化不是拍脑袋](docs/03-data-pipeline.md)
+- [04 · Results · 业务影响 + 复盘](docs/04-results.md)

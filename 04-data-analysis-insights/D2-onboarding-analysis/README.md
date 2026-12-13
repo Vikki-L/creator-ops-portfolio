@@ -1,3 +1,7 @@
+**简体中文** · [English](README.en.md)
+
+> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)。[模块归属](../../docs/module-map.md) · [已确认口径](../../docs/evidence-and-gaps.md)。
+
 # D2 · Onboarding Analysis · 新大使入职转化漏斗分析
 
 > 分析新加入的校园大使从「入职」到「首次发视频」的转化漏斗 · 直接反哺 C1 Bot 二期设计
@@ -18,8 +22,8 @@
 
 ### 完整 Python 分析 Pipeline
 ```
-数据清洗 → 可视化 → 报告生成 
-→ URL 准备 → 视频切片 
+数据清洗 → 可视化 → 报告生成
+→ URL 准备 → 视频切片
 → 深度切片分析（按多维度）
 → Part2 报告（含 deep dive、topN、分级深度切片 等）
 → 视频元数据分析 → 去重 → 混淆变量检查

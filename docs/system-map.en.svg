@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1192" height="812" viewBox="0 0 1192 812" role="img" aria-labelledby="title description">
+<title id="title">How a brand runs its UGC program</title><desc id="description">Six stages connect creators with the platform and operations team. When work ends, revoke script access first, settle outstanding pay on schedule, then disable accounts.</desc>
+<defs><linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="40%"><stop stop-color="#245fe9"/><stop offset="1" stop-color="#6448d9"/></linearGradient><linearGradient id="base" x1="0%" y1="0%" x2="100%" y2="25%"><stop stop-color="#f1f6ff"/><stop offset="1" stop-color="#f6f5fe"/></linearGradient><clipPath id="panel"><rect x="24" y="92" width="1144" height="598" rx="19"/></clipPath></defs>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1192" height="812" fill="url(#base)" rx="20" />
+<g transform="translate(34 24)">
+<rect x="0" y="0" width="44" height="44" fill="url(#accent)" rx="13" />
+<path d="M10 17h23l-6 -6 M34 27H11l6 6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="94" y="57" font-size="31" font-weight="650" fill="#182442" text-anchor="start" >How a brand runs its UGC program</text>
+<text x="1153" y="53" font-size="21" font-weight="600" fill="#596c98" text-anchor="end" >Coach × Creator</text>
+<g clip-path="url(#panel)">
+<rect x="24" y="92" width="1144" height="598" fill="#fff" rx="0" />
+<rect x="24" y="92" width="1144" height="70" fill="#1d3056" rx="0" />
+<rect x="474" y="162" width="360" height="528" fill="#edf2ff" rx="0" />
+<rect x="474" y="92" width="360" height="70" fill="url(#accent)" rx="0" />
+<path d="M101 250 H1145" stroke="#d7e1f2" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M101 338 H1145" stroke="#d7e1f2" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M101 426 H1145" stroke="#d7e1f2" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M101 514 H1145" stroke="#d7e1f2" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M101 602 H1145" stroke="#d7e1f2" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M70 202 V643" stroke="#cddaf5" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="51" y="135" font-size="21" font-weight="600" fill="#e3eaff" text-anchor="start" >Stage</text>
+<g transform="translate(210 113)">
+<path d="M16 9a5 5 0 1 1-10 0a5 5 0 1 1 10 0M2 25c0-10 18-10 18 0M21 6l7 4-7 4Z" stroke="#e5edff" stroke-width="2.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="251" y="135" font-size="23" font-weight="600" fill="#fff" text-anchor="start" >Creator</text>
+<g transform="translate(511 113)">
+<path d="M13 1L1 8l12 7 12-7zM1 14l12 7 12-7M1 20l12 7 12-7" stroke="#e5edff" stroke-width="2.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="552" y="135" font-size="23" font-weight="600" fill="#fff" text-anchor="start" >Platform</text>
+<g transform="translate(866 113)">
+<path d="M16 8a5 5 0 1 1-10 0a5 5 0 1 1 10 0M2 25c0-11 18-11 18 0M21 4a5 5 0 0 1 0 9m1 4q5 1 5 8" stroke="#e5edff" stroke-width="2.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="907" y="135" font-size="23" font-weight="600" fill="#fff" text-anchor="start" >Coach &amp; team</text>
+<g transform="translate(474 127)">
+<circle r="16" fill="#f8faff" stroke="#d6e1ff"/>
+<path d="M-8 -3H8l-4 -4M8 3H-8l4 4" stroke="#3e59cc" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(834 127)">
+<circle r="16" fill="#f8faff" stroke="#d6e1ff"/>
+<path d="M-8 -3H8l-4 -4M8 3H-8l4 4" stroke="#3e59cc" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<circle cx="70" cy="206" r="21" fill="#ebf1ff" stroke="white" stroke-width="4"/>
+<text x="70" y="212" font-size="16" font-weight="650" fill="#275be2" text-anchor="middle" >01</text>
+<text x="101" y="213" font-size="18" font-weight="600" fill="#182442" text-anchor="start" >Join</text>
+<text x="210" y="202" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Verify identity and complete</text>
+<text x="210" y="225" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >a warm-up assignment</text>
+<g transform="translate(496 193)">
+<path d="M4 4h17q3 0 3 3v10q0 3-3 3h-9l-7 5v-5H4q-2 0-2-3V7q0-3 2-3zM8 10h10M8 14h6" stroke="#405be0" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="537" y="201" font-size="19" font-weight="600" fill="#213f99" text-anchor="start" >Onboarding bot</text>
+<text x="537" y="228" font-size="15.5" font-weight="400" fill="#405477" text-anchor="start" >Guide new creators and answer FAQs</text>
+<text x="856" y="202" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Handle exceptions and update</text>
+<text x="856" y="225" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >the onboarding guide</text>
+<circle cx="70" cy="294" r="21" fill="#ebf1ff" stroke="white" stroke-width="4"/>
+<text x="70" y="300" font-size="16" font-weight="650" fill="#275be2" text-anchor="middle" >02</text>
+<text x="101" y="301" font-size="18" font-weight="600" fill="#182442" text-anchor="start" >Plan</text>
+<text x="210" y="290" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Pick a script and film</text>
+<text x="210" y="313" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >from the template</text>
+<g transform="translate(496 281)">
+<path d="M3 4h8v8H3zM15 4h8v8h-8zM3 16h8v7H3zM15 16h8v7h-8z" stroke="#405be0" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="537" y="289" font-size="19" font-weight="600" fill="#213f99" text-anchor="start" >Template library</text>
+<text x="537" y="316" font-size="15.5" font-weight="400" fill="#405477" text-anchor="start" >Compare views and engagement</text>
+<text x="856" y="290" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Match templates to creators</text>
+<text x="856" y="313" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >based on past performance</text>
+<circle cx="70" cy="382" r="21" fill="#ebf1ff" stroke="white" stroke-width="4"/>
+<text x="70" y="388" font-size="16" font-weight="650" fill="#275be2" text-anchor="middle" >03</text>
+<text x="101" y="389" font-size="18" font-weight="600" fill="#182442" text-anchor="start" >Review</text>
+<text x="210" y="378" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Submit a video and</text>
+<text x="210" y="401" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >revise it using feedback</text>
+<g transform="translate(496 369)">
+<path d="M3 6q0-2 2-2h16q2 0 2 2v14q0 2-2 2H5q-2 0-2-2zM11 9l6 4-6 4Z" stroke="#405be0" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="537" y="377" font-size="19" font-weight="600" fill="#213f99" text-anchor="start" >AI checks and versions</text>
+<text x="537" y="404" font-size="15.5" font-weight="400" fill="#405477" text-anchor="start" >Reject clear violations of fixed rules</text>
+<text x="856" y="378" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Review each version and</text>
+<text x="856" y="401" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >explain what needs to change</text>
+<circle cx="70" cy="470" r="21" fill="#ebf1ff" stroke="white" stroke-width="4"/>
+<text x="70" y="476" font-size="16" font-weight="650" fill="#275be2" text-anchor="middle" >04</text>
+<text x="101" y="477" font-size="18" font-weight="600" fill="#182442" text-anchor="start" >Publish</text>
+<text x="210" y="466" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Add a link for each</text>
+<text x="210" y="489" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >platform post</text>
+<g transform="translate(496 457)">
+<path d="M15 10a5 5 0 0 0-7 0l-5 5a5 5 0 0 0 7 7l3-3M11 16a5 5 0 0 0 7 0l5-5a5 5 0 0 0-7-7l-3 3" stroke="#405be0" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="537" y="465" font-size="19" font-weight="600" fill="#213f99" text-anchor="start" >Post tracking</text>
+<text x="537" y="492" font-size="15.5" font-weight="400" fill="#405477" text-anchor="start" >Link each post to its source video</text>
+<text x="856" y="466" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Check daily reports and</text>
+<text x="856" y="489" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >follow up on unusual activity</text>
+<circle cx="70" cy="558" r="21" fill="#ebf1ff" stroke="white" stroke-width="4"/>
+<text x="70" y="564" font-size="16" font-weight="650" fill="#275be2" text-anchor="middle" >05</text>
+<text x="101" y="565" font-size="18" font-weight="600" fill="#182442" text-anchor="start" >Assess</text>
+<text x="210" y="554" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Apply feedback to</text>
+<text x="210" y="577" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >the next shoot</text>
+<g transform="translate(496 545)">
+<path d="M3 3v20h21M8 18v-5M14 18V5M20 18V9" stroke="#405be0" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="537" y="553" font-size="19" font-weight="600" fill="#213f99" text-anchor="start" >Account scorecard</text>
+<text x="537" y="580" font-size="15.5" font-weight="400" fill="#405477" text-anchor="start" >Track output and results by account</text>
+<text x="856" y="554" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Review progress weekly or</text>
+<text x="856" y="577" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >every two weeks and adjust coaching</text>
+<circle cx="70" cy="646" r="21" fill="#ebf1ff" stroke="white" stroke-width="4"/>
+<text x="70" y="652" font-size="16" font-weight="650" fill="#275be2" text-anchor="middle" >06</text>
+<text x="101" y="653" font-size="18" font-weight="600" fill="#182442" text-anchor="start" >Confirm</text>
+<text x="210" y="642" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Check the statement or</text>
+<text x="210" y="665" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >flag a discrepancy</text>
+<g transform="translate(496 633)">
+<path d="M5 2h16v22l-4-3-4 3-4-3-4 3ZM9 8h8M9 13h8M9 17h4" stroke="#405be0" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="537" y="641" font-size="19" font-weight="600" fill="#213f99" text-anchor="start" >One statement per cycle</text>
+<text x="537" y="668" font-size="15.5" font-weight="400" fill="#405477" text-anchor="start" >List base pay, bonuses and corrections</text>
+<text x="856" y="642" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >Resolve discrepancies before</text>
+<text x="856" y="665" font-size="17" font-weight="400" fill="#293856" text-anchor="start" >finance pays the creator</text>
+</g>
+<rect x="24" y="92" width="1144" height="598" fill="none" rx="19" stroke="#dce3f4"/>
+<rect x="24" y="708" width="1144" height="80" fill="#1d3056" rx="17" />
+<g transform="translate(50 734)">
+<path d="M6 12V8a7 7 0 0 1 14 0v4M3 12H23V26H3ZM13 18v3" stroke="#fbcb89" stroke-width="2.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="89" y="755" font-size="21" font-weight="600" fill="#ffda9c" text-anchor="start" >Offboarding</text>
+<path d="M226 730v36" stroke="#53668b" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="270" y="755" font-size="21" font-weight="550" fill="#fff" text-anchor="start" >Revoke script access</text>
+<text x="584" y="755" font-size="21" font-weight="550" fill="#fff" text-anchor="start" >Settle pay on schedule</text>
+<text x="931" y="755" font-size="21" font-weight="550" fill="#fff" text-anchor="start" >Disable accounts</text>
+<path d="M490 748h50l-8-7m8 7l-8 7" stroke="#a9c1ff" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M828 748h50l-8-7m8 7l-8 7" stroke="#a9c1ff" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</svg>

@@ -1,3 +1,7 @@
+**简体中文** · [English](README.en.md)
+
+> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)。[模块归属](../../docs/module-map.md) · [已确认口径](../../docs/evidence-and-gaps.md)。
+
 # B2 · Competitor Monitor · 竞品账号监控中台
 
 > 多维度统一管理 · 覆盖 5-8 个北美 AI 教育竞品的 1000+ 账号
@@ -42,3 +46,7 @@
 ---
 
 [← Board 02](../) · [← Main Portfolio](../../)
+
+## 已收回本项目的详细材料
+
+- [🟢 Competitor Monitor · 竞品账号监控中台](docs/independent-case-study.md)
