@@ -1,4 +1,6 @@
-> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)，在整条流程中负责：新人漏斗与 FAQ 复盘。模块上下游见[完整归属表](../../docs/module-map.md)。以下保留原案例描述，数字与上线状态请结合[材料核对](../../docs/evidence-and-gaps.md)阅读。
+**简体中文** · [English](README.en.md)
+
+> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)。[模块归属](../../docs/module-map.md) · [已确认口径](../../docs/evidence-and-gaps.md)。
 
 # D2 · Onboarding Analysis · 新大使入职转化漏斗分析
 

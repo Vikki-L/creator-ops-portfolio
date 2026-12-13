@@ -1,4 +1,6 @@
-> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)，在整条流程中负责：新人接入。模块上下游见[完整归属表](../../docs/module-map.md)。以下保留原案例描述，数字与上线状态请结合[材料核对](../../docs/evidence-and-gaps.md)阅读。
+**简体中文** · [English](README.en.md)
+
+> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)。[模块归属](../../docs/module-map.md) · [已确认口径](../../docs/evidence-and-gaps.md)。
 
 # C1 · Onboarding Bot · Discord 新人入职自动化
 
@@ -44,13 +46,16 @@ pull Slack data → filter Onboarding messages → label & prepare
 → generate FAQ dashboard
 ```
 
-输出 FAQ 聚类成果（哪些问题被问得最多、Coach 标记 marker 的分布）→ **直接驱动二期 Bot 知识库的内容设计**。
+输出 FAQ 聚类成果（哪些问题被问得最多、Coach 标记 marker 的分布），用于二期知识库与流程优化。FAQ 二期已经上线，机器人优先回答常见问题，无法解决时由人工接手。
+
+提效分析以上线为节点，对比 onboarding 总时长，并拆分 FYP recording 提交、warmup 视频等环节。
 
 ## 📊 Key Results
 
 - ✅ Onboarding 团队**人工 DM 工作量显著下降**
 - ✅ Bot 挂掉重启不丢人状态（状态持久化生效）
-- ✅ 二期优化**有数据依据**（不是拍脑袋）
+- ✅ Bot 跑通 **95%**，其余由人工兜底。
+- ✅ FAQ 二期已经上线，优化有真实前后统计支持。
 
 ## 🔧 What I Owned
 

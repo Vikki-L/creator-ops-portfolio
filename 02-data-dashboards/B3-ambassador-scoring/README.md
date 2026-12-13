@@ -1,14 +1,16 @@
-> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)，在整条流程中负责：周期评估。模块上下游见[完整归属表](../../docs/module-map.md)。以下保留原案例描述，数字与上线状态请结合[材料核对](../../docs/evidence-and-gaps.md)阅读。
+**简体中文** · [English](README.en.md)
+
+> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)。[模块归属](../../docs/module-map.md) · [已确认口径](../../docs/evidence-and-gaps.md)。
 
 # B3 · Ambassador Scoring · 校园大使潜力评分
 
-> ⭐ Python 自研评分模型 · 评估 600+ 大使 · 辅助 Coach 团队基于数据清退 ~400 位
+> ⭐ Python 自研评分模型 · 累计评估 600+ 位 Creator · 研究与回测支持 Coach 周期性决策
 
 ## 🎯 The Problem
 
 Coach 团队凭经验判断该不该清退某位大使，缺乏量化标准：
 - "感觉这人不行了" 是经验判断，但没有数据支撑
-- 600+ 位大使**无法逐个手动评估**
+- 累计 600+ 位大使**需要统一的评估依据**
 - 不同 Coach 的判断标准不一致
 
 需要一套**统一的量化评分体系**辅助决策。
@@ -43,13 +45,13 @@ Coach 团队凭经验判断该不该清退某位大使，缺乏量化标准：
 - **Trend / Warmup 视频自动识别与剔除**（关键词匹配）→ 避免被低质量视频拖累评分
 
 ### 方法论来源
-配套的「三段踢人」标准**来自 D3 Turbo.ai 数据洞察**（"30 视频判断爆款"规律）。详见 [D3 模块](../../04-data-analysis-insights/D3-turbo-insights/)。
+分阶段评估思路来自自身团队与成熟 UGC 竞品的数据研究和回测。在每个账号发布二十多条内容时，为 Coach 提供判断依据。详见 [D3 模块](../../04-data-analysis-insights/D3-turbo-insights/)。
 
 ## 📊 Key Results
 
 - ✅ **评估 600+ 位大使**
-- ✅ **基于学期数据辅助清退 ~400 位**
-- ✅ Coach 团队按评分结果执行清退，达人池整体质量明显提升
+- ✅ 支持 Coach 按周或双周评估、指导与人员调整。
+- ✅ 评分辅助 Coach 判断，最终培养或终止合作由 Coach 决定。
 
 ## 🔧 What I Owned
 
@@ -65,7 +67,7 @@ Coach 团队凭经验判断该不该清退某位大使，缺乏量化标准：
 ## 已收回本项目的详细材料
 
 - [01 · Problem & Context](docs/01-problem-and-context.md)
-- [02 · Data Insight · "30 视频判断爆款"](docs/02-data-insight.md)
+- [历史研究文档：阶段观察与评分依据（当前口径见确认记录）](docs/02-data-insight.md)
 - [03 · Scoring Model · 评分模型详细设计](docs/03-scoring-model.md)
 - [04 · Product Integration · 与 Coach 工作流的集成](docs/04-product-integration.md)
 - [05 · Results · 量化效果](docs/05-results.md)

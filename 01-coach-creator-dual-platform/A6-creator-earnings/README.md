@@ -1,40 +1,23 @@
-> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)，在整条流程中负责：结算核心：Creator 侧。模块上下游见[完整归属表](../../docs/module-map.md)。以下保留原案例描述，数字与上线状态请结合[材料核对](../../docs/evidence-and-gaps.md)阅读。
+**简体中文** · [English](README.en.md)
 
-# A6 · Creator Earnings · 大使薪酬展示（Creator 端）
+> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)。[模块归属](../../docs/module-map.md) · [已确认口径](../../docs/evidence-and-gaps.md) · [原型图解 · 从团队结算到个人薪资条](../../docs/prototypes.md)。
 
-> Creator 端的薪酬可视化页面 · 与 A2（Coach 端结算）双端联动 · 自助确认入口
+# A6 · Creator Earnings · Creator 薪资查看与确认
 
-## 🎯 The Problem
+## 原流程中的问题
 
-Creator 端原本看不到自己当前的：
-- 本周分级
-- 本周收入预估
-- 每条视频对应的薪酬 + 奖励
-- 历史结算记录
+Creator 需要在聊天工具中询问收入、奖励和结算进度，Coach 要反复解释与核对，双方难以直接查看同一份明细。
 
-→ 全靠在 Slack 上私聊 Coach 一次次问 → Coach 重复劳动 + Creator 信息黑盒。
+## 平台内确认
 
-## 💡 The Approach
+Creator 在 Earnings 页面查看分级、收入预估、周期薪资条及历史记录。每个周期对应一张薪资条，在其中查看基础报酬、view bonus、reward、补发等明细，直接确认或提出异议。
 
-Creator 端 Earnings 页面：
+A6 与 A2 Coach 结算管理对应同一条结算流程。确认后继续跟踪支付，Creator 无需再返回 Slack、Discord、WhatsApp 等工具完成薪资确认。
 
-- **本周分级显示**
-- **视频明细**（每条视频对应的薪酬 + 奖励）
-- **累计 / 历史结算记录**
-- **自助确认入口**（与 A2 联动，Creator 在自己账号确认薪酬明细）
+## 效果与职责
 
-## 📊 Key Results
+自助确认机制对应结算争议减少 80% 的结果；算薪、导出与一键发送确认的准备工作由约 10 小时降至几分钟，支付另计。
 
-- ✅ 减少 Coach 对个体咨询的接待量
-- ✅ Creator 对薪酬可视化 → 投入度提升
-- ✅ 自助确认机制减少结算争议
+我负责 PRD、Creator 端原型、与 A2 的字段及状态衔接；研发团队负责开发上线。
 
-## 🔧 What I Owned
-
-- 完整 PRD 主导
-- Creator 端 Earnings 页面原型
-- 与 A2（Coach 端结算系统）的字段对齐与状态衔接
-
----
-
-[← Board 01](../) · [← Main Portfolio](../../)
+[返回双端模块](../) · [Coach 结算](../A2-internal-payroll/) · [返回完整项目](../../)

@@ -1,4 +1,6 @@
-> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)，在整条流程中负责：外部内容研究。模块上下游见[完整归属表](../../docs/module-map.md)。以下保留原案例描述，数字与上线状态请结合[材料核对](../../docs/evidence-and-gaps.md)阅读。
+**简体中文** · [English](README.en.md)
+
+> 本页属于[Coach × Creator 自营 UGC 系统](../../README.md)。[模块归属](../../docs/module-map.md) · [已确认口径](../../docs/evidence-and-gaps.md)。
 
 # B2 · Competitor Monitor · 竞品账号监控中台
 

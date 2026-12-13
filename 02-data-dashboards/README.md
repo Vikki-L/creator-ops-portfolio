@@ -1,5 +1,7 @@
 # 数据入口、监控与评估
 
+**简体中文** · [English](README.en.md)
+
 [返回完整项目](../README.md) · [查看全部模块归属](../docs/module-map.md)
 
 本目录包含投稿数据入口及四类监控 / 分析能力。B6 是上游数据流转；其他模块为同一支 UGC 团队的日常跟进和内容策略服务。
@@ -17,4 +19,4 @@
 - [01-why-dashboards-matter](docs/01-why-dashboards-matter.md)
 - [02-design-principles](docs/02-design-principles.md)
 
-原目录编号继续用于历史引用；本目录属于一个完整项目。旧案例数字和状态统一见[效果与材料核对](../docs/evidence-and-gaps.md)。
+原目录编号继续用于历史引用；本目录属于一个完整项目。当前数字和状态统一见[事实口径与确认记录](../docs/evidence-and-gaps.md)。

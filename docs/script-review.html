@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title data-en="From video to script · Coach Daily Monitor">从发布视频查回脚本 · Coach Daily Monitor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fe;color:#1b2a49;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1200px;margin:auto;padding:24px 30px}
+header,.row,summary,.metric{display:flex;justify-content:space-between;align-items:center;gap:8px}
+header{border-bottom:1px solid #d7dff0;padding-bottom:14px}
+a{color:#294fc5;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
+h1{font-size:clamp(23px,3vw,32px);line-height:1.35;margin:22px 0 6px}p{margin:0}h2{font-size:20px;margin:0;line-height:1.5}
+small,.muted,footer{color:#516282;font-size:14px}
+.pill{background:#e9efff;color:#2b50b8;font-weight:600;padding:3px 10px;border-radius:8px;font-size:13px;white-space:nowrap}
+.columns{margin:20px 0 14px;display:grid;grid-template-columns:1fr 1.1fr;gap:18px;align-items:start}
+article{border:1px solid #dce3f2;border-radius:16px;padding:21px;background:white;min-width:0}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;padding:0}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #e79b2e;outline-offset:2px}
+.vrow{width:100%;display:grid;align-items:center;grid-template-columns:1fr 61px 73px;text-align:left;gap:5px;padding:9px 12px;border-radius:10px;margin:2px 0}
+.vrow:last-child{margin-bottom:0}.vrow span:last-child{text-align:right}.vrow small{display:block;font-size:12px}.vrow b{color:#244fbb}
+.labels{font-size:13px;color:#526585;margin-top:13px;background:#f6f8fc}
+button:hover,summary:hover{background:#f0f5ff}
+button[aria-pressed=true]{background:#eaf1ff;box-shadow:inset 3px 0 0 #3766df}
+blockquote{margin:14px 0;background:#f5f7fc;border-radius:10px;padding:12px 14px}
+blockquote strong{color:#2149b9}blockquote p{margin-top:3px}
+.metric{margin:10px 0;display:grid;grid-template-columns:35px 1fr 62px 66px}
+.metric strong,.metric span:last-child{text-align:right}
+.track{height:11px;border-radius:5px;background:#edf0f9;overflow:hidden}
+.fill{height:100%;background:#3461db;border-radius:5px}
+#previous .fill{background:#9facce}
+.note{margin-top:17px;color:#243859;padding:12px 15px;background:#eef3ff;border-radius:10px}
+.note b{display:block;color:#2349ae;margin-bottom:3px}
+summary{color:#2c50b5;font-weight:600;cursor:pointer;padding:12px 2px 4px;list-style:none}
+summary::-webkit-details-marker{display:none}summary:after{content:'＋'}details[open] summary:after{content:'−'}
+table{width:100%;font-size:13px;border-collapse:collapse}
+th,td{padding:7px;text-align:right;border-bottom:1px solid #e2e7f0}th:first-child,td:first-child{text-align:left}td.hit{color:#244ebc;font-weight:650}
+footer{font-size:13px;line-height:1.8}
+@media(max-width:920px){.columns{grid-template-columns:1fr}main{padding:16px}article{padding:16px}.vrow{grid-template-columns:1fr 55px 63px}}
+@media(max-width:500px){main{padding:12px}h2{font-size:18px}article{padding:12px}.vrow{font-size:14px;grid-template-columns:1fr 36px 55px;padding:8px;gap:3px}.row{flex-wrap:wrap}header{font-size:13px}.metric{font-size:14px;grid-template-columns:32px 1fr 50px 54px}th,td{padding:5px 3px;font-size:12px}.muted{font-size:13px}.pill{font-size:12px}.columns{gap:12px}}
+
+#locale{font-size:14px;line-height:1.5;border:1px solid #c7d3e7;border-radius:8px;padding:5px 12px;background:white;color:#244db1;white-space:nowrap;font-weight:600}
+#locale:hover{background:#ebf1ff}header{flex-wrap:wrap;gap:9px}header>:first-child{margin-right:auto}
+@media(max-width:520px){header{font-size:14px}#locale{padding:5px 8px;font-size:13px}}
+html[lang=en] .metric{grid-template-columns:54px 1fr 48px 60px} html[lang=en] h1{text-wrap:balance} @media(max-width:480px){header .pill{order:3}html[lang=en] .vrow{grid-template-columns:1fr 40px 54px}}
+</style>
+<main>
+<header><a href="tour.html#monitor" data-en="← Daily Monitor">← 返回日常看板</a><span class="pill" data-en="Demo · Fictional data">交互示例 · 虚构数据</span><button type="button" id="locale">English</button></header>
+<h1 data-en="Yesterday’s video did well. Is the script worth using again?">昨天的视频跑得好，这条脚本值得再拍吗？</h1>
+<p class="muted" data-en="Select a video, follow its template code back to the script, then check whether other creators had similar results.">在 Coach Daily Monitor 选一条视频，通过模板编号找到脚本，再看这套拍法换人之后的表现。</p>
+<div class="columns">
+<article>
+<div class="row"><h2>Coach Daily Monitor</h2><span class="pill" data-en="Yesterday · TikTok">昨日 · TikTok</span></div>
+<p class="muted" id="totals"></p>
+<div class="vrow labels"><span data-en="Video / Creator">视频 / Creator</span><span data-en="Code">模板</span><span data-en="Views">播放量</span></div>
+<div id="videos" aria-label="视频明细" data-en-label="Video details"></div>
+</article>
+<article>
+<div aria-live="polite">
+<div class="row"><h2 id="name"></h2><span class="pill" id="code"></span></div>
+<blockquote><strong data-en="Script library · Filming notes">脚本库 · 拍摄要点</strong><p id="script"></p></blockquote>
+<strong data-en="How many videos reached 5,000 views in each period?">同一模板，前两期有多少条达到 5,000 播放？</strong>
+<p class="muted" data-en="Compare the first seven days on TikTok. Yesterday’s posts are too new to include.">只比 TikTok 视频发布后 7 天的播放量，昨天的新视频暂不计入。</p>
+<div id="previous" class="metric"></div><div id="latest" class="metric"></div>
+<p class="muted" id="creators"></p>
+<div class="note"><b id="decision"></b><p id="reason"></p></div>
+</div>
+<details><summary data-en="View matching videos from the latest period">查看最近一期匹配的视频</summary>
+<table><thead><tr><th data-en="Video ID">视频编号</th><th>Creator</th><th data-en="7-day views">7 天播放量</th><th data-en="Hit 5K">达标</th></tr></thead><tbody></tbody></table>
+</details>
+</article>
+</div>
+<footer data-en="This example combines the script library and two dashboards. The submission form carries the selected template code. It cannot tell which lines a creator used verbatim. The periods, results and decisions are illustrative. The coach decides what to film next.">本页根据旧项目的脚本库、日常看板和模板看板重新编排。Creator 选用模板后，投稿页会带上编号。编号标识所选脚本模板，无法说明成片逐句用了哪些文案。这里的观察期、判断与数据仅用于演示，由 Coach 决定下一轮怎么拍。</footer>
+</main>
+<script>
+
+const params = new URLSearchParams(location.search);
+const en = params.get('lang') === 'en';
+const tr = (zh, english) => en ? english : zh;
+const locale = document.getElementById('locale');
+let position = 0;
+function initialPosition(fallback=0) {
+  const value = Number(params.get('step'));
+  return Number.isInteger(value) && value >= 1 && value <= 6 ? value-1 : fallback;
+}
+if (en) {
+  document.documentElement.lang = 'en';
+  document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset.en);
+  document.querySelectorAll('[data-en-label]').forEach(el=>el.setAttribute('aria-label',el.dataset.enLabel));
+  document.querySelectorAll('a[href]').forEach(el=>{
+    const link = new URL(el.href);
+    link.searchParams.set('lang','en');
+    el.href = link.href;
+  });
+}
+locale.textContent = tr('English','中文');
+locale.lang = tr('en','zh-CN');
+locale.onclick = () => {
+  const url = new URL(location.href);
+  url.searchParams.set('lang',tr('en','zh'));
+  url.searchParams.set('step',position+1);
+  const details = document.querySelector('details');
+  if (details) url.searchParams.set('expanded',details.open?'1':'0');
+  location.replace(url.href);
+};
+
+const yesterday=[
+ ['三步整理桌面','Mia','T07',16200],
+ ['开箱前先看尺寸','Creator D','T08',8400],
+ ['小空间改造','Creator B','T07',6300],
+ ['一个支架的五个参数','Mia','T09',2300],
+ ['收纳盒能装多少','Creator D','T07',1900],
+ ['键盘规格介绍','Creator D','T09',900]
+];
+const people=['Mia','Creator B','Creator D'];
+const templates={
+ T07:['先看成品，再拆步骤','第一秒展示整理后的桌面，切回改造前的画面，再用三个动作讲清做法。',6,[12600,8400,7100,3900,9200,5100,4500,3300,14100,6800,5700,2700],'继续拍，换场景验证','三位创作者都拍出了达标视频。下一轮保留成品开场，换成厨房和衣柜，观察这个结构能否复用。'],
+ T08:['先提问题，再做实测','先问这件东西能不能放进小空间，再用尺子或实物展示尺寸。',4,[15400,7700,6400,2100,2800,4200,1700,1100,4300,2900,2100,1300],'改开场，单独测试','最近一期达标的三条都来自 Mia。昨天另一位创作者也有一条起量，值得回看片头。改版用新编号，再请不同创作者试拍。'],
+ T09:['从产品参数讲起','先依次介绍尺寸、材质和重量，再展示实际使用场景。',1,[900,1400,1100,1700,2100,4100,800,1300,2600,2000,1700,900],'淘汰旧版，保留历史记录','两期共 24 条只有 1 条达标。核实发布和匹配记录后，暂停分配这个版本。下一轮可以从用户遇到的具体问题切入。']
+};
+if(en){
+ const titles=['Desk reset in three steps','Check the size before unboxing','A small space makeover','Five stand specs','How much fits in this bin?','Keyboard specs'];
+ yesterday.forEach((video,i)=>video[0]=titles[i]);
+ const copy={
+ T07:['Show the result first','Open with the finished desk. Cut back to the original setup, then show three steps to get there.','Reuse the opening in a new setting','All three creators had at least one hit. Try the same structure in a kitchen or closet and compare the results.'],
+ T08:['Ask a question and test it','Ask if the product fits a small space. Check with a ruler or show it next to a familiar object.','Give the revised opening its own test','Mia made all three hits in the latest period. Another creator had a promising post yesterday. Review the openings, give the revision a new code and test it with more creators.'],
+ T09:['Lead with specifications','List dimensions, materials and weight before showing how someone would use the product.','Retire this version and keep its history','Just one of 24 videos reached the target. Check the post links and template matches, then stop assigning this version. Next time, open with a problem the viewer recognizes.']
+ };
+ for(const [code,[name,script,decision,reason]] of Object.entries(copy)){
+  const row=templates[code]; row[0]=name;row[1]=script;row[4]=decision;row[5]=reason;
+ }
+}
+const q=s=>document.querySelector(s),fmt=n=>n.toLocaleString('en-US');
+const count=a=>a.filter(n=>n>=5000).length;
+function bar(selector,label,hits,n){
+ const pct=(100*hits/n).toFixed(1);
+ q(selector).innerHTML='<span>'+label+'</span><div class="track"><div class="fill" style="width:'+pct+'%"></div></div><span>'+hits+' / '+n+'</span><strong>'+pct+'%</strong>';
+}
+function select(i){
+ position=i;
+ const [title,author,code]=yesterday[i];
+ const [name,script,prev,plays,decision,reason]=templates[code];
+ document.querySelectorAll('#videos button').forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));
+ q('#name').textContent=name;q('#code').textContent=tr('模板 ','Template ')+code;q('#script').textContent=script;
+ bar('#previous',tr('上期','Prior'),prev,12);bar('#latest',tr('本期','Latest'),count(plays),plays.length);
+ q('#creators').textContent=tr('本期达标数　','Latest hits · ')+people.map((person,k)=>person+' '+count(plays.slice(k*4,k*4+4))+'/4').join('　');
+ q('#decision').textContent=decision;q('#reason').textContent=reason;
+ q('tbody').innerHTML=plays.map((n,k)=>'<tr><td>'+code+'-'+String(k+1).padStart(2,'0')+'</td><td>'+people[Math.floor(k/4)]+'</td><td>'+fmt(n)+'</td>'+(n>=5000?'<td class="hit">'+tr('是','Yes')+'</td>':'<td>'+tr('否','No')+'</td>')+'</tr>').join('');
+}
+q('#totals').textContent=yesterday.length+tr(' 条视频 · ',' videos · ')+fmt(yesterday.reduce((n,v)=>n+v[3],0))+tr(' 次播放',' views');
+yesterday.forEach(([label,author,code,views],i)=>{
+ const b=document.createElement('button');b.className='vrow';
+ b.innerHTML='<span>'+label+'<small>'+author+'</small></span><b>'+code+'</b><span>'+fmt(views)+'</span>';
+ b.onclick=()=>{select(i);if(matchMedia('(max-width:920px)').matches)q('#name').scrollIntoView({block:'start'})};q('#videos').append(b);
+});select(initialPosition());
+q('details').open=params.get('expanded')==='1';
+</script>
+</html>
